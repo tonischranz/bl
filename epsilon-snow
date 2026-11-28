@@ -13,7 +13,7 @@ printf "\e[?1000h\e[?1006h\e[?25l"
 
 SNOWFLAKES=("❄" "❅" "❆")
 SNOW_COLORS=(255 159 153 117 195)
-BACKGROUND_COLORS=(17 18 19 16 0)
+BACKGROUND_COLORS=(17 18 19 16 16)
 SNOWMAN_ARTS=(
     $' __|¨¨¨|__ \n  ( ° ° )  \n  /  :  \\  \n (   :   ) \n❄❄❄❄❄❄❄❄❄'
     $'   .-.-.   \n  ( o o )  \n  -| ^ |-  \n  (  -  )  \n❄❄❄❄❄❄❄❄❄'
